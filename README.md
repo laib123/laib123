@@ -59,15 +59,11 @@ Backend engineer who enjoys building **scalable, cloud-native APIs** and **event
 
 Personal reference implementations of backend patterns I find useful — feel free to browse or fork.
 
-### 🔄 [nestjs-event-driven-pipeline](https://github.com/YOUR_USERNAME/nestjs-event-driven-pipeline)
-Azure Service Bus topics & queues — pub/sub with retry-safe consumers and dead-letter handling.
-`NestJS` · `Azure Service Bus` · `TypeScript`
-
-### 🔍 [nestjs-geo-search-api](https://github.com/YOUR_USERNAME/nestjs-geo-search-api)
+### [nestjs-geo-search-api](https://github.com/laib123/nestjs-elasticsearch-geo-search)
 Elasticsearch geo-distance search with custom `function_score` ranking and multi-filter queries.
 `NestJS` · `Elasticsearch` · `TypeScript`
 
-### 🐍 [python-azure-functions](https://github.com/YOUR_USERNAME/python-azure-functions)
+### [python-azure-functions](https://github.com/laib123/azure-functions-background-processing)
 Blob, timer & queue-triggered functions for image processing and scheduled reporting pipelines.
 `Python` · `Azure Functions`
 
